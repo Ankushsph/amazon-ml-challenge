@@ -1,0 +1,64 @@
+# Large artifacts and model files
+artifacts/
+*.joblib
+*.pkl
+*.h5
+*.model
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Data files (if any)
+*.csv
+*.json
+*.xlsx
+*.parquet
+
+# Model checkpoints and training artifacts
+checkpoints/
+models/
+logs/
+runs/
+
+# Hugging Face cache
+hf_cache/
+
+# Text and image embeddings
+*_emb_cache.joblib
+image_emb_cache.joblib
+text_emb_cache.joblib
